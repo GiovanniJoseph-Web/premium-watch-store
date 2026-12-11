@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium Watches | أناقة لا تعرف الزمن. صُنعت من أجلك.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="style/style.css">
+</head>
+<body class="bg-ink text-ivory font-body antialiased">
+
+<!-- NAVBAR -->
+<header id="nav" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+  <div class="mx-auto flex max-w-7xl flex-row-reverse items-center justify-between px-5 py-5 md:px-10">
+    <a href="#home" dir="ltr" class="logo font-display text-xl sm:text-2xl tracking-[.28em]">PREMIUM <span class="text-gold">WATCHES</span></a>
+    <nav class="hidden items-center gap-9 text-sm tracking-wide lg:flex flex-row-reverse">
+      <a class="nav-link" href="#home">الرئيسية</a><a class="nav-link" href="#about">من نحن</a>
+      <a class="nav-link" href="#collection">المجموعة</a><a class="nav-link" href="#bestsellers">الأكثر مبيعًا</a>
+      <a class="nav-link" href="#contact">تواصل معنا</a>
+      <a href="#collection" class="btn-gold">تسوّق الآن</a>
+    </nav>
+    <button id="menuBtn" class="lg:hidden p-2" aria-label="فتح القائمة" aria-expanded="false">
+      <span class="burger"></span>
+    </button>
+  </div>
+  <nav id="mobileNav" class="mobile-nav lg:hidden">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#collection">المجموعة</a>
+    <a href="#bestsellers">الأكثر مبيعًا</a><a href="#contact">تواصل معنا</a>
+    <a href="#collection" class="btn-gold mt-4 text-center">تسوّق الآن</a>
+  </nav>
+</header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero relative flex min-h-screen items-center overflow-hidden">
+  <div class="mx-auto grid w-full max-w-7xl items-center gap-10 px-5 pb-16 pt-32 md:px-10 lg:grid-cols-2">
+    <div class="hero-copy relative z-10">
+      <p class="mb-6 text-sm text-gold">Premium Watches · تشكيلة مختارة</p>
+      <h1 class="font-display text-5xl font-medium leading-[1.05] sm:text-6xl xl:text-7xl">أناقة لا تعرف الزمن.<br><em class="font-normal text-silver">صُنعت من أجلك.</em></h1>
+      <p class="mt-7 max-w-md text-base font-light leading-relaxed text-silver">ستانلس ستيل وزجاج مقاوم للخدش وواجهات هيكلية بتشطيب يدوي. إحدى عشرة ساعة، كل واحدة اتصنعت عشان تتلبس سنين طويلة وتتوارث بعد كده.</p>
+      <div class="mt-10 flex flex-wrap items-center gap-6">
+        <a href="#collection" class="btn-gold">استكشف المجموعة</a>
+        <a href="#featured" class="link-line">شاهد الإصدارات المميزة</a>
+      </div>
+    </div>
+    <div class="hero-img relative mx-auto w-full max-w-md lg:max-w-lg">
+      <div class="hero-frame"><img src="assets/IMG-20261211-WA0010.jpg" alt="ساعة Prisma Nuit الهيكلية بزجاج أزرق" fetchpriority="high"></div>
+      <div class="hero-tag"><span class="font-display text-xl">Prisma Nuit</span><span class="text-xs text-silver">ستانلس مصقول الأوجه · ميناء هيكلي</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 md:px-10 lg:grid-cols-2">
+    <div class="about-imgs reveal">
+      <img class="about-a" src="assets/IMG-20261211-WA0001.jpg" alt="ساعة Carré Noir المربعة" loading="lazy">
+      <img class="about-b" src="assets/IMG-20261211-WA0007.jpg" alt="ساعة Tonneau Argent الهيكلية" loading="lazy">
+    </div>
+    <div class="reveal">
+      <h2 class="h2">اختار الساعة اللي تشبهك</h2>
+      <p class="mt-6 max-w-lg leading-relaxed text-silver">Premium Watch متجر ساعات أونلاين بيقدّم تشكيلة من التصميمات والأشكال المختلفة، من الكلاسيك الهادي للرياضي والهيكلي، عشان تلاقي اللي يناسب ذوقك.</p>
+      <p class="mt-4 max-w-lg leading-relaxed text-silver">سواء بتدوّر على ساعة للشغل، أو لمناسبة خاصة، أو هدية لحد غالي، هتلاقي عندنا اختيارات أنيقة بتفرق في إطلالتك.</p>
+      <dl class="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-8">
+        <div><dt class="font-display text-2xl text-gold">أشكال متنوعة</dt><dd class="mt-1 text-sm text-silver">دائرية ومربعة ومنحوتة</dd></div>
+        <div><dt class="font-display text-2xl text-gold">لكل مناسبة</dt><dd class="mt-1 text-sm text-silver">من الكلاسيك للرياضي</dd></div>
+        <div><dt class="font-display text-2xl text-gold">توصيل لكل مصر</dt><dd class="mt-1 text-sm text-silver">والدفع عند الاستلام</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection" class="section bg-charcoal">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <div class="reveal mb-10 flex flex-col justify-between gap-3 md:flex-row md:items-end">
+      <h2 class="h2">مجموعتنا</h2>
+      <p id="resultCount" class="text-sm text-silver" aria-live="polite"></p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="فلاتر المنتجات">
+      <div id="catChips" class="flex flex-wrap gap-2"></div>
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <label class="field"><span>الشكل</span>
+          <select id="styleSel"><option value="all">كل الأشكال</option></select></label>
+        <label class="field"><span>السعر</span>
+          <select id="priceSel">
+            <option value="all">أي سعر</option><option value="0-250">أقل من 250 ج.م</option>
+            <option value="250-400">من 250 إلى 400 ج.م</option><option value="400-9999">أكثر من 400 ج.م</option>
+          </select></label>
+        <label class="field"><span>ترتيب حسب</span>
+          <select id="sortSel">
+            <option value="featured">الموصى به</option><option value="low">السعر: من الأقل للأعلى</option>
+            <option value="high">السعر: من الأعلى للأقل</option><option value="rating">الأعلى تقييمًا</option>
+          </select></label>
+      </div>
+    </div>
+    <div id="grid" class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+    <p id="empty" class="hidden py-20 text-center text-silver">مفيش ساعات مطابقة للفلاتر دي. <button id="resetBtn" class="text-gold underline">مسح الفلاتر</button></p>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section id="bestsellers" class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <h2 class="h2 reveal mb-10">الأكثر مبيعًا</h2>
+    <div id="bestGrid" class="snap-row"></div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section id="featured" class="section bg-charcoal">
+  <div class="mx-auto max-w-7xl space-y-24 px-5 md:px-10" id="featuredList"></div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers" class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <h2 class="h2 reveal mb-10">عروض خاصة</h2>
+    <div class="grid gap-6 md:grid-cols-3">
+      <article class="offer reveal"><p class="offer-big">خصم يصل إلى 20%</p><h3 class="font-display text-2xl">عروض الشتاء</h3><p class="mt-2 text-sm text-silver">على موديلات الهيكلي والكرونوغراف المختارة، لحد 31 ديسمبر.</p><a href="#collection" class="link-line mt-6 inline-block">تسوّق العروض</a></article>
+      <article class="offer offer-gold reveal"><p class="offer-big">نقش مجاني</p><h3 class="font-display text-2xl">ركن الهدايا</h3><p class="mt-2 text-sm">اكتب لحد 20 حرف على ظهر أي ساعة، من غير أي تكلفة.</p><a href="#collection" class="link-line mt-6 inline-block">اختار هديتك</a></article>
+      <article class="offer reveal"><p class="offer-big">شحن مجاني</p><h3 class="font-display text-2xl">لكل محافظات مصر، ومؤمّن</h3><p class="mt-2 text-sm text-silver">كل طلب بيوصلك في علبة هدايا فاخرة، مؤمّن ومتابَع، والدفع عند الاستلام متاح.</p><a href="#contact" class="link-line mt-6 inline-block">تفاصيل التوصيل</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section bg-charcoal">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <h2 class="h2 reveal mb-12">ليه تختارنا</h2>
+    <div class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="why reveal"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.4 6.7 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg><h3>جودة فاخرة</h3><p>ستانلس ستيل 316L، وزجاج مقاوم للخدش، ومقاومة للماء متجرّبة.</p></div>
+      <div class="why reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><h3>تصاميم أنيقة</h3><p>مقاسات رسمها صنّاع ساعات، مش بتتبع الموضة.</p></div>
+      <div class="why reveal"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg><h3>اهتمام بالتفاصيل</h3><p>كل ميناء ومسمار وحلقة في السوار بتتفحص بإيد خبير.</p></div>
+      <div class="why reveal"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><h3>خدمة عملاء موثوقة</h3><p>فريق حقيقي بيرد عليك في نفس اليوم، والصيانة مغطاة لمدة خمس سنين.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="mx-auto max-w-7xl px-5 md:px-10">
+    <h2 class="h2 reveal mb-12">رأي عملائنا</h2>
+    <div id="reviews" class="grid gap-6 md:grid-cols-3"></div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer id="contact" class="border-t border-white/10 bg-black">
+  <div class="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-4 md:px-10">
+    <div class="md:col-span-2">
+      <a href="#home" dir="ltr" class="logo font-display text-2xl tracking-[.28em]">PREMIUM <span class="text-gold">WATCHES</span></a>
+      <p class="mt-4 max-w-sm text-sm leading-relaxed text-silver">ساعات اتصنعت عشان تتلبس كل يوم وتفضل معاك العمر كله.</p>
+      <div class="mt-6 flex gap-3">
+        <a class="social" href="#" aria-label="إنستجرام"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/></svg></a>
+        <a class="social" href="#" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a class="social" href="#" aria-label="يوتيوب"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10 9.5v5l4-2.5z"/></svg></a>
+      </div>
+    </div>
+    <div><h3 class="font-display text-xl">استكشف</h3>
+      <ul class="mt-4 space-y-2 text-sm text-silver"><li><a href="#about">من نحن</a></li><li><a href="#collection">المجموعة</a></li><li><a href="#bestsellers">الأكثر مبيعًا</a></li><li><a href="#offers">العروض</a></li></ul></div>
+    <div><h3 class="font-display text-xl">تواصل معنا</h3>
+      <ul class="mt-4 space-y-2 text-sm text-silver"><li>12 شارع التحرير، وسط البلد، القاهرة</li><li><bdi dir="ltr">+20 100 555 0147</bdi></li><li><bdi dir="ltr">hello@maisonaurelle.example</bdi></li><li>من السبت للخميس، 10 ص – 6 م</li></ul></div>
+  </div>
+  <p class="border-t border-white/10 py-6 text-center text-xs text-silver">© <span id="yr"></span> Premium Watches. جميع الحقوق محفوظة. موقع تجريبي بمنتجات خيالية.</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" data-close aria-label="إغلاق">&times;</button>
+    <img id="mImg" alt="">
+    <div class="p-6 md:p-10">
+      <p id="mCat" class="text-sm text-gold"></p>
+      <h3 id="mTitle" class="mt-1 font-display text-4xl"></h3>
+      <div id="mRating" class="mt-3"></div>
+      <div id="mPrice" class="mt-4 flex items-baseline gap-3"></div>
+      <p id="mDesc" class="mt-5 leading-relaxed text-silver"></p>
+      <ul id="mSpecs" class="mt-6 space-y-2 border-t border-white/10 pt-6 text-sm"></ul>
+      <button id="mBuy" class="btn-gold mt-8 w-full">أضف إلى السلة</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
